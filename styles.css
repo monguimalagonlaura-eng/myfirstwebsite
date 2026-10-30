@@ -1,0 +1,58 @@
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0% !important;
+    padding: 0% !important;
+}
+
+.caja1 {
+    background-color: rgb(159, 94, 224);
+    height: 200px;
+}
+
+.caja2 {
+    background-color: rgb(194, 137, 67);
+    height: 200px;
+}
+
+.caja3 {
+    background-color: rgb(114, 173, 58);
+    height: 200px;
+}
+
+.caja4 {
+    background-color: rgb(99, 66, 231);
+    height: 200px;
+}
+
+.caja5 {
+    background-color: rgb(141, 235, 88);
+    height: 200px;
+}
+
+.caja6 {
+    background-color: rgb(231, 98, 218);
+    height: 200px;
+}
+
+.caja7 {
+    background-color: rgb(109, 108, 32);
+    height: 200px;
+}
+
+.caja8 {
+    background-color: rgb(57, 226, 66);
+    height: 200px;
+}
+
+.caja9 {
+    background-color: rgb(68, 91, 196);
+    height: 200px;
+}
+
+.caja10 {
+    background-color: rgb(56, 199, 209);
+    height: 200px;
+}
